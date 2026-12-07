@@ -29,3 +29,4 @@ l’arrivée dans un nouveau territoire peut entrainer certaines difficultés po
 2- objectifs
 -Faciliter l'accès au services et équipements au nouvel arrivant 
 -Centraliser l'information dans un outils facile d'accès 
+-L'outil doit permettre de répondre immédiatement à des besoins concrets de proximité, (" Où est l'école la plus proche ?")
