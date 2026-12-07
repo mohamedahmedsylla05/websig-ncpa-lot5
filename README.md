@@ -18,3 +18,8 @@ Sapeur Pompier, Police
 Création d'un personnage
 Nom:DIOP
 Prenom: Mamadou
+provenance: Daakar, Senegal
+lieu d'habitation: Centre ville
+situation matrimoniale: Marié avec 2 enfants
+profession: Medecin généraliste
+
