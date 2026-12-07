@@ -25,5 +25,5 @@ profession: Medecin généraliste
 
 Cahier des charges : 
 1- Contexte et commanditaire 
-l’arrivée dans un nouveau territoire peut entrainer certaines difficultés pour les habitants qui ne connaissent pas encore les équipenments et services disponibles à proximité de leur domicile. C'est dans ce cadre que pour le NCPA nous commande de mettre à disposition du grand public un websig (à livrer le 8 janvier et à présenté le 11 janvier) permettant de découvrir, localiser et consulter les informations relatives aux équipements et services de proximité.
+l’arrivée dans un nouveau territoire peut entrainer certaines difficultés pour les habitants qui ne connaissent pas encore les équipenments et services disponibles à proximité de leur domicile. C'est dans ce cadre que  le NCPA nous commande de mettre à disposition du grand public un websig (à livrer le 8 janvier et à présenté le 11 janvier) permettant de découvrir, localiser et consulter les informations relatives aux équipements et services de proximité.
 
