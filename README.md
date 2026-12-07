@@ -1,2 +1,20 @@
 # websig-ncpa-lot5
-utttuy
+Sujet: Equipement et services
+Réflexion à avoir sur la commande
+Territoires: NCPA 
+
+Pour quelqu’un qui veut venir habiter il faut avoir des informations sur:
+
+Mobilités et transports (gare, arrêt bus, tram covoiturage etc)
+Education 
+santé ( hôpitaux, pharmacie etc)
+Loisirs (théatre, 
+Déchetterie ( borne de tri, points de collecte 
+Commerce et services de proximité (restaurant)
+Logement( Intervalle des prix du loyer)
+Services publics et administrative
+Sapeur Pompier, Police
+(Hébergement)
+Création d'un personnage
+Nom:DIOP
+Prenom: Mamadou
