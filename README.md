@@ -23,4 +23,6 @@ lieu d'habitation: Centre ville
 situation matrimoniale: Marié avec 2 enfants
 profession: Medecin généraliste
 
+Cahier des charges : 
+1- Contexte et commanditaire 
 
